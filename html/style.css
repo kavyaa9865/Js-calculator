@@ -1,0 +1,25 @@
+h1{
+    color: #000000;
+    font-size:35px;
+}
+body{
+    background-color:aqua;
+    text-align:center;
+    font-family:arial;
+}
+    img{
+        width: 300px;
+        height: 200px;
+    }
+    h3{
+        color:blue;
+        font-size:200px;
+    }
+    input{
+        background-color: aquamarine;
+        border-radius: 5px;
+        color:blanchedalmond;
+        padding:10px 25px;
+    }
+}
+
